@@ -1,10 +1,10 @@
 {
   "username": "ahnafwzz",
-  "total_contributions": 4948,
-  "active_days": 284,
+  "total_contributions": 4950,
+  "active_days": 285,
   "range": {
     "start": "2025-11-30",
-    "end": "2026-12-03"
+    "end": "2026-12-04"
   },
   "days": [
     {
@@ -1851,29 +1851,34 @@
       "date": "2026-12-03",
       "count": 1,
       "level": 1
+    },
+    {
+      "date": "2026-12-04",
+      "count": 2,
+      "level": 1
     }
   ],
   "top_repos": [
+    {
+      "name": "Daspro",
+      "description": "Kumpulan program latihan dan tugas mata kuliah Dasar Pemrograman menggunakan bahasa C++, mencakup logika percabangan, perulangan, perhitungan geometri, studi kasus menu, hingga pengelolaan dan sorting data.",
+      "language": "C++",
+      "stars": 0,
+      "updated_at": "2026-12-04T11:13:08Z"
+    },
+    {
+      "name": "jaringan",
+      "description": "Kumpulan simulasi jaringan komputer menggunakan Cisco Packet Tracer (.pkt & .pka), mencakup konfigurasi CLI router, perhitungan subnetting VLSM, serta implementasi Static Routing, RIPv2, dan OSPF.",
+      "language": "Unknown",
+      "stars": 0,
+      "updated_at": "2026-12-04T10:31:50Z"
+    },
     {
       "name": "stki-film-retrieval-research",
       "description": "Riset STKI: CineMatch, pencarian film dari deskripsi alur cerita dengan TF-IDF dan cosine similarity. Membandingkan 4 skenario preprocessing (S1-S4) pada 500 sinopsis TMDB, dievaluasi dengan Hit Rate@5 dan MRR pada 30 kueri uji, plus analisis kegagalan akibat vocabulary mismatch.",
       "language": "Jupyter Notebook",
       "stars": 0,
       "updated_at": "2026-12-03T05:53:46Z"
-    },
-    {
-      "name": "branchops",
-      "description": "BranchOps adalah sistem pelaporan tiket operasional berarsitektur Offline-First (Flutter + Supabase). Dirancang agar pelapor dapat mencatat kendala cabang kapan saja meski tanpa internet, dengan fitur sinkronisasi cerdas berbasis UUID.",
-      "language": "Dart",
-      "stars": 0,
-      "updated_at": "2026-10-30T06:05:31Z"
-    },
-    {
-      "name": "sistem-rental-camping-dart-ui",
-      "description": "UI aplikasi rental perlengkapan camping berbasis Flutter dan Dart.",
-      "language": "C++",
-      "stars": 0,
-      "updated_at": "2026-10-19T10:29:36Z"
     }
   ],
   "languages": {
@@ -1897,11 +1902,11 @@
         "percent": 12
       },
       {
-        "name": "Java",
+        "name": "Packet Tracer",
         "percent": 7
       },
       {
-        "name": "Packet Tracer",
+        "name": "Java",
         "percent": 7
       },
       {
