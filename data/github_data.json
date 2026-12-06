@@ -1,47 +1,12 @@
 {
   "username": "ahnafwzz",
-  "total_contributions": 4950,
-  "active_days": 285,
+  "total_contributions": 4901,
+  "active_days": 281,
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 15,
-      "level": 2
-    },
-    {
-      "date": "2025-12-03",
-      "count": 15,
-      "level": 2
-    },
-    {
-      "date": "2025-12-04",
-      "count": 15,
-      "level": 2
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 5,
-      "level": 1
-    },
     {
       "date": "2025-12-07",
       "count": 5,
@@ -1861,29 +1826,34 @@
       "date": "2026-12-05",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-06",
+      "count": 6,
+      "level": 1
     }
   ],
   "top_repos": [
+    {
+      "name": "Alpro",
+      "description": "Kumpulan implementasi Algoritma, Struktur Data, dan OOP menggunakan bahasa C++, mencakup Sorting, Searching, Linked List, Stack, Queue, Binary Tree Traversal, hingga Enkapsulasi.",
+      "language": "C++",
+      "stars": 0,
+      "updated_at": "2026-12-06T16:04:52Z"
+    },
+    {
+      "name": "branchops",
+      "description": "Sistem pelaporan tiket operasional cabang berarsitektur offline-first (Flutter, SQLite, Supabase). Pelapor dapat mencatat kendala kapan saja tanpa internet dengan sinkronisasi otomatis berbasis UUID.",
+      "language": "Dart",
+      "stars": 0,
+      "updated_at": "2026-12-06T06:35:10Z"
+    },
     {
       "name": "Daspro",
       "description": "Kumpulan program latihan dan tugas mata kuliah Dasar Pemrograman menggunakan bahasa C++, mencakup logika percabangan, perulangan, perhitungan geometri, studi kasus menu, hingga pengelolaan dan sorting data.",
       "language": "C++",
       "stars": 0,
       "updated_at": "2026-12-04T11:13:08Z"
-    },
-    {
-      "name": "jaringan",
-      "description": "Kumpulan simulasi jaringan komputer menggunakan Cisco Packet Tracer (.pkt & .pka), mencakup konfigurasi CLI router, perhitungan subnetting VLSM, serta implementasi Static Routing, RIPv2, dan OSPF.",
-      "language": "Unknown",
-      "stars": 0,
-      "updated_at": "2026-12-04T10:31:50Z"
-    },
-    {
-      "name": "stki-film-retrieval-research",
-      "description": "Riset STKI: CineMatch, pencarian film dari deskripsi alur cerita dengan TF-IDF dan cosine similarity. Membandingkan 4 skenario preprocessing (S1-S4) pada 500 sinopsis TMDB, dievaluasi dengan Hit Rate@5 dan MRR pada 30 kueri uji, plus analisis kegagalan akibat vocabulary mismatch.",
-      "language": "Jupyter Notebook",
-      "stars": 0,
-      "updated_at": "2026-12-03T05:53:46Z"
     }
   ],
   "languages": {
@@ -1916,7 +1886,7 @@
       },
       {
         "name": "PHP",
-        "percent": 5
+        "percent": 6
       },
       {
         "name": "Blade",
@@ -1924,7 +1894,7 @@
       },
       {
         "name": "Other",
-        "percent": 11
+        "percent": 10
       }
     ]
   }
