@@ -1,10 +1,10 @@
 {
   "username": "ahnafwzz",
-  "total_contributions": 4901,
-  "active_days": 281,
+  "total_contributions": 4904,
+  "active_days": 283,
   "range": {
     "start": "2025-12-07",
-    "end": "2026-12-09"
+    "end": "2026-12-10"
   },
   "days": [
     {
@@ -1844,72 +1844,77 @@
     },
     {
       "date": "2026-12-09",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-10",
+      "count": 2,
+      "level": 1
     }
   ],
   "top_repos": [
+    {
+      "name": "ahnaf-journal",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "updated_at": "2026-12-10T04:48:10Z"
+    },
+    {
+      "name": "nafflix",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "updated_at": "2026-12-10T02:27:53Z"
+    },
     {
       "name": "Alpro",
       "description": "Kumpulan implementasi Algoritma, Struktur Data, dan OOP menggunakan bahasa C++, mencakup Sorting, Searching, Linked List, Stack, Queue, Binary Tree Traversal, hingga Enkapsulasi.",
       "language": "C++",
       "stars": 0,
       "updated_at": "2026-12-06T16:04:52Z"
-    },
-    {
-      "name": "branchops",
-      "description": "Sistem pelaporan tiket operasional cabang berarsitektur offline-first (Flutter, SQLite, Supabase). Pelapor dapat mencatat kendala kapan saja tanpa internet dengan sinkronisasi otomatis berbasis UUID.",
-      "language": "Dart",
-      "stars": 0,
-      "updated_at": "2026-12-06T06:35:10Z"
-    },
-    {
-      "name": "Daspro",
-      "description": "Kumpulan program latihan dan tugas mata kuliah Dasar Pemrograman menggunakan bahasa C++, mencakup logika percabangan, perulangan, perhitungan geometri, studi kasus menu, hingga pengelolaan dan sorting data.",
-      "language": "C++",
-      "stars": 0,
-      "updated_at": "2026-12-04T11:13:08Z"
     }
   ],
   "languages": {
-    "repo_count": 14,
+    "repo_count": 16,
     "weighting": "repo",
     "items": [
       {
         "name": "HTML",
-        "percent": 21
+        "percent": 26
       },
       {
         "name": "C++",
-        "percent": 17
+        "percent": 15
       },
       {
         "name": "Dart",
-        "percent": 16
+        "percent": 14
       },
       {
         "name": "Jupyter Notebook",
-        "percent": 12
+        "percent": 10
       },
       {
         "name": "Packet Tracer",
-        "percent": 7
-      },
-      {
-        "name": "Java",
-        "percent": 7
-      },
-      {
-        "name": "PHP",
         "percent": 6
       },
       {
-        "name": "Blade",
-        "percent": 4
+        "name": "Java",
+        "percent": 6
+      },
+      {
+        "name": "JavaScript",
+        "percent": 5
+      },
+      {
+        "name": "PHP",
+        "percent": 5
       },
       {
         "name": "Other",
-        "percent": 10
+        "percent": 13
       }
     ]
   }
