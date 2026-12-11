@@ -1,10 +1,10 @@
 {
   "username": "ahnafwzz",
-  "total_contributions": 4904,
+  "total_contributions": 4907,
   "active_days": 283,
   "range": {
     "start": "2025-12-07",
-    "end": "2026-12-10"
+    "end": "2026-12-11"
   },
   "days": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "date": "2025-12-08",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
@@ -1849,52 +1849,61 @@
     },
     {
       "date": "2026-12-10",
-      "count": 2,
+      "count": 4,
       "level": 1
+    },
+    {
+      "date": "2026-12-11",
+      "count": 0,
+      "level": 0
     }
   ],
   "top_repos": [
+    {
+      "name": "stki-film-retrieval-research",
+      "description": "Riset STKI: CineMatch, pencarian film dari deskripsi alur cerita dengan TF-IDF dan cosine similarity. Membandingkan 4 skenario preprocessing (S1-S4) pada 500 sinopsis TMDB, dievaluasi dengan Hit Rate@5 dan MRR pada 30 kueri uji, plus analisis kegagalan akibat vocabulary mismatch.",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "updated_at": "2026-12-10T16:35:56Z"
+    },
+    {
+      "name": "panjat-tebing-id",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "updated_at": "2026-12-10T16:30:56Z"
+    },
     {
       "name": "ahnaf-journal",
       "description": "",
       "language": "HTML",
       "stars": 0,
       "updated_at": "2026-12-10T04:48:10Z"
-    },
-    {
-      "name": "nafflix",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "updated_at": "2026-12-10T02:27:53Z"
-    },
-    {
-      "name": "Alpro",
-      "description": "Kumpulan implementasi Algoritma, Struktur Data, dan OOP menggunakan bahasa C++, mencakup Sorting, Searching, Linked List, Stack, Queue, Binary Tree Traversal, hingga Enkapsulasi.",
-      "language": "C++",
-      "stars": 0,
-      "updated_at": "2026-12-06T16:04:52Z"
     }
   ],
   "languages": {
-    "repo_count": 16,
+    "repo_count": 17,
     "weighting": "repo",
     "items": [
       {
         "name": "HTML",
-        "percent": 26
+        "percent": 27
       },
       {
         "name": "C++",
-        "percent": 15
-      },
-      {
-        "name": "Dart",
         "percent": 14
       },
       {
+        "name": "Dart",
+        "percent": 13
+      },
+      {
         "name": "Jupyter Notebook",
-        "percent": 10
+        "percent": 9
+      },
+      {
+        "name": "PHP",
+        "percent": 6
       },
       {
         "name": "Packet Tracer",
@@ -1905,12 +1914,8 @@
         "percent": 6
       },
       {
-        "name": "JavaScript",
-        "percent": 5
-      },
-      {
-        "name": "PHP",
-        "percent": 5
+        "name": "CSS",
+        "percent": 6
       },
       {
         "name": "Other",
