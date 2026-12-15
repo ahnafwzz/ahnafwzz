@@ -1,10 +1,10 @@
 {
   "username": "ahnafwzz",
-  "total_contributions": 4869,
-  "active_days": 279,
+  "total_contributions": 4871,
+  "active_days": 280,
   "range": {
     "start": "2025-12-14",
-    "end": "2026-12-14"
+    "end": "2026-12-15"
   },
   "days": [
     {
@@ -159,7 +159,7 @@
     },
     {
       "date": "2026-01-13",
-      "count": 5,
+      "count": 6,
       "level": 1
     },
     {
@@ -1834,11 +1834,23 @@
     },
     {
       "date": "2026-12-14",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-15",
       "count": 0,
       "level": 0
     }
   ],
   "top_repos": [
+    {
+      "name": "gamestore-admin",
+      "description": "Panel admin CMS berbasis PHP dan MySQL untuk mengelola berita dan kategori game dengan dukungan mode terang/gelap, pencarian, filter, serta perlindungan keamanan CSRF dan prepared statement.",
+      "language": "PHP",
+      "stars": 0,
+      "updated_at": "2026-12-14T10:29:04Z"
+    },
     {
       "name": "panjat-tebing-id",
       "description": "Portal informasi panjat tebing Indonesia: jenis, peralatan, teknik, dan keselamatan, dilengkapi forum diskusi (PHP + MySQL), chatbot Nafrope, dan alat perencana yang bisa diekspor ke PDF.",
@@ -1852,22 +1864,15 @@
       "language": "PHP",
       "stars": 0,
       "updated_at": "2026-12-13T14:47:04Z"
-    },
-    {
-      "name": "stki-film-retrieval-research",
-      "description": "Riset STKI: CineMatch, pencarian film dari deskripsi alur cerita dengan TF-IDF dan cosine similarity. Membandingkan 4 skenario preprocessing (S1-S4) pada 500 sinopsis TMDB, dievaluasi dengan Hit Rate@5 dan MRR pada 30 kueri uji, plus analisis kegagalan akibat vocabulary mismatch.",
-      "language": "Jupyter Notebook",
-      "stars": 0,
-      "updated_at": "2026-12-10T16:35:56Z"
     }
   ],
   "languages": {
-    "repo_count": 18,
+    "repo_count": 19,
     "weighting": "repo",
     "items": [
       {
         "name": "HTML",
-        "percent": 26
+        "percent": 24
       },
       {
         "name": "C++",
@@ -1878,28 +1883,28 @@
         "percent": 12
       },
       {
-        "name": "Jupyter Notebook",
-        "percent": 9
-      },
-      {
         "name": "PHP",
-        "percent": 9
+        "percent": 12
       },
       {
-        "name": "JavaScript",
-        "percent": 6
+        "name": "Jupyter Notebook",
+        "percent": 8
       },
       {
         "name": "CSS",
-        "percent": 6
+        "percent": 7
+      },
+      {
+        "name": "JavaScript",
+        "percent": 7
       },
       {
         "name": "Packet Tracer",
-        "percent": 6
+        "percent": 5
       },
       {
         "name": "Other",
-        "percent": 13
+        "percent": 12
       }
     ]
   }
