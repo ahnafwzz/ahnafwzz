@@ -1,10 +1,10 @@
 {
   "username": "ahnafwzz",
-  "total_contributions": 4871,
-  "active_days": 280,
+  "total_contributions": 4872,
+  "active_days": 281,
   "range": {
     "start": "2025-12-14",
-    "end": "2026-12-15"
+    "end": "2026-12-16"
   },
   "days": [
     {
@@ -1841,9 +1841,21 @@
       "date": "2026-12-15",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 1,
+      "level": 1
     }
   ],
   "top_repos": [
+    {
+      "name": "ahnaf-journal",
+      "description": "Personal profile, tech stack showcase, and mountain climbing logs built with semantic HTML5, modern CSS3, and Vanilla JavaScript.",
+      "language": "CSS",
+      "stars": 0,
+      "updated_at": "2026-12-15T17:36:51Z"
+    },
     {
       "name": "gamestore-admin",
       "description": "Panel admin CMS berbasis PHP dan MySQL untuk mengelola berita dan kategori game dengan dukungan mode terang/gelap, pencarian, filter, serta perlindungan keamanan CSRF dan prepared statement.",
@@ -1857,13 +1869,6 @@
       "language": "HTML",
       "stars": 0,
       "updated_at": "2026-12-13T17:53:41Z"
-    },
-    {
-      "name": "loome-store",
-      "description": "Website toko pakaian minimalis berbasis PHP dengan fitur interaktif Asisten Style (kalkulator ukuran, style quiz, kombinasi outfit, dan pesan cepat).",
-      "language": "PHP",
-      "stars": 0,
-      "updated_at": "2026-12-13T14:47:04Z"
     }
   ],
   "languages": {
@@ -1872,7 +1877,7 @@
     "items": [
       {
         "name": "HTML",
-        "percent": 24
+        "percent": 21
       },
       {
         "name": "C++",
@@ -1887,12 +1892,12 @@
         "percent": 12
       },
       {
-        "name": "Jupyter Notebook",
-        "percent": 8
+        "name": "CSS",
+        "percent": 10
       },
       {
-        "name": "CSS",
-        "percent": 7
+        "name": "Jupyter Notebook",
+        "percent": 8
       },
       {
         "name": "JavaScript",
