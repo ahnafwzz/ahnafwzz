@@ -1,47 +1,12 @@
 {
   "username": "ahnafwzz",
-  "total_contributions": 4872,
-  "active_days": 281,
+  "total_contributions": 4862,
+  "active_days": 278,
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 5,
-      "level": 1
-    },
     {
       "date": "2025-12-21",
       "count": 5,
@@ -1139,7 +1104,7 @@
     },
     {
       "date": "2026-07-28",
-      "count": 5,
+      "count": 6,
       "level": 1
     },
     {
@@ -1861,58 +1826,63 @@
       "date": "2026-12-19",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1,
+      "level": 1
     }
   ],
   "top_repos": [
+    {
+      "name": "sleepsense-disorder-classification",
+      "description": "Sistem klasifikasi gangguan tidur (None, Insomnia, Sleep Apnea) berbasis machine learning end-to-end dengan Python dan scikit-learn, membandingkan KNN, Naive Bayes, dan Decision Tree.",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "updated_at": "2026-12-20T13:30:43Z"
+    },
+    {
+      "name": "branchops",
+      "description": "Sistem pelaporan tiket operasional cabang berarsitektur offline-first (Flutter, SQLite, Supabase). Pelapor dapat mencatat kendala kapan saja tanpa internet dengan sinkronisasi otomatis berbasis UUID.",
+      "language": "Dart",
+      "stars": 0,
+      "updated_at": "2026-12-20T12:22:38Z"
+    },
     {
       "name": "ahnaf-journal",
       "description": "Personal profile, tech stack showcase, and mountain climbing logs built with semantic HTML5, modern CSS3, and Vanilla JavaScript.",
       "language": "CSS",
       "stars": 0,
       "updated_at": "2026-12-15T17:36:51Z"
-    },
-    {
-      "name": "gamestore-admin",
-      "description": "Panel admin CMS berbasis PHP dan MySQL untuk mengelola berita dan kategori game dengan dukungan mode terang/gelap, pencarian, filter, serta perlindungan keamanan CSRF dan prepared statement.",
-      "language": "PHP",
-      "stars": 0,
-      "updated_at": "2026-12-14T10:29:04Z"
-    },
-    {
-      "name": "panjat-tebing-id",
-      "description": "Portal informasi panjat tebing Indonesia: jenis, peralatan, teknik, dan keselamatan, dilengkapi forum diskusi (PHP + MySQL), chatbot Nafrope, dan alat perencana yang bisa diekspor ke PDF.",
-      "language": "HTML",
-      "stars": 0,
-      "updated_at": "2026-12-13T17:53:41Z"
     }
   ],
   "languages": {
-    "repo_count": 19,
+    "repo_count": 20,
     "weighting": "repo",
     "items": [
       {
         "name": "HTML",
-        "percent": 21
-      },
-      {
-        "name": "C++",
-        "percent": 13
-      },
-      {
-        "name": "Dart",
-        "percent": 12
-      },
-      {
-        "name": "PHP",
-        "percent": 12
-      },
-      {
-        "name": "CSS",
-        "percent": 10
+        "percent": 20
       },
       {
         "name": "Jupyter Notebook",
-        "percent": 8
+        "percent": 13
+      },
+      {
+        "name": "C++",
+        "percent": 12
+      },
+      {
+        "name": "Dart",
+        "percent": 11
+      },
+      {
+        "name": "PHP",
+        "percent": 11
+      },
+      {
+        "name": "CSS",
+        "percent": 9
       },
       {
         "name": "JavaScript",
