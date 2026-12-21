@@ -1,10 +1,10 @@
 {
   "username": "ahnafwzz",
-  "total_contributions": 4862,
-  "active_days": 278,
+  "total_contributions": 4865,
+  "active_days": 280,
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-20"
+    "end": "2026-12-21"
   },
   "days": [
     {
@@ -1104,7 +1104,7 @@
     },
     {
       "date": "2026-07-28",
-      "count": 6,
+      "count": 7,
       "level": 1
     },
     {
@@ -1814,8 +1814,8 @@
     },
     {
       "date": "2026-12-17",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
     },
     {
       "date": "2026-12-18",
@@ -1831,29 +1831,34 @@
       "date": "2026-12-20",
       "count": 1,
       "level": 1
+    },
+    {
+      "date": "2026-12-21",
+      "count": 1,
+      "level": 1
     }
   ],
   "top_repos": [
+    {
+      "name": "e-perpus",
+      "description": "Sistem informasi perpustakaan digital berbasis PHP dan MySQL dengan fitur katalog buku, manajemen e-book, role Admin/Petugas/Anggota, transaksi peminjaman dan denda otomatis, serta ekspor laporan CSV.",
+      "language": "PHP",
+      "stars": 0,
+      "updated_at": "2026-12-21T07:11:55Z"
+    },
+    {
+      "name": "stki-film-retrieval-research",
+      "description": "Riset STKI: CineMatch, pencarian film dari deskripsi alur cerita dengan TF-IDF dan cosine similarity. Membandingkan 4 skenario preprocessing (S1-S4) pada 500 sinopsis TMDB, dievaluasi dengan Hit Rate@5 dan MRR pada 30 kueri uji, plus analisis kegagalan akibat vocabulary mismatch.",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "updated_at": "2026-12-21T06:07:46Z"
+    },
     {
       "name": "sleepsense-disorder-classification",
       "description": "Sistem klasifikasi gangguan tidur (None, Insomnia, Sleep Apnea) berbasis machine learning end-to-end dengan Python dan scikit-learn, membandingkan KNN, Naive Bayes, dan Decision Tree.",
       "language": "Jupyter Notebook",
       "stars": 0,
       "updated_at": "2026-12-20T13:30:43Z"
-    },
-    {
-      "name": "branchops",
-      "description": "Sistem pelaporan tiket operasional cabang berarsitektur offline-first (Flutter, SQLite, Supabase). Pelapor dapat mencatat kendala kapan saja tanpa internet dengan sinkronisasi otomatis berbasis UUID.",
-      "language": "Dart",
-      "stars": 0,
-      "updated_at": "2026-12-20T12:22:38Z"
-    },
-    {
-      "name": "ahnaf-journal",
-      "description": "Personal profile, tech stack showcase, and mountain climbing logs built with semantic HTML5, modern CSS3, and Vanilla JavaScript.",
-      "language": "CSS",
-      "stars": 0,
-      "updated_at": "2026-12-15T17:36:51Z"
     }
   ],
   "languages": {
@@ -1862,7 +1867,11 @@
     "items": [
       {
         "name": "HTML",
-        "percent": 20
+        "percent": 15
+      },
+      {
+        "name": "PHP",
+        "percent": 15
       },
       {
         "name": "Jupyter Notebook",
@@ -1877,12 +1886,8 @@
         "percent": 11
       },
       {
-        "name": "PHP",
-        "percent": 11
-      },
-      {
         "name": "CSS",
-        "percent": 9
+        "percent": 10
       },
       {
         "name": "JavaScript",
