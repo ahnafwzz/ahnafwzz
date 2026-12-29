@@ -1,6 +1,6 @@
 {
   "username": "ahnafwzz",
-  "total_contributions": 4832,
+  "total_contributions": 4834,
   "active_days": 275,
   "range": {
     "start": "2025-12-28",
@@ -1839,11 +1839,18 @@
     },
     {
       "date": "2026-12-29",
-      "count": 1,
+      "count": 3,
       "level": 1
     }
   ],
   "top_repos": [
+    {
+      "name": "machine-learning-notes",
+      "description": "Catatan belajar Machine Learning: regresi, preprocessing, bias-variance, evaluasi metrik, dan pipeline klasifikasi dengan scikit-learn.",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "updated_at": "2026-12-29T05:43:32Z"
+    },
     {
       "name": "poliklinik-sehat",
       "description": "Aplikasi web manajemen poliklinik rawat jalan (PHP + MySQL): antrian pasien, pemeriksaan dokter, resep, stok obat, kasir, dan laporan. Tiga peran: admin, dokter, pasien.",
@@ -1857,17 +1864,10 @@
       "language": "PHP",
       "stars": 0,
       "updated_at": "2026-12-21T07:11:55Z"
-    },
-    {
-      "name": "stki-film-retrieval-research",
-      "description": "Riset STKI: CineMatch, pencarian film dari deskripsi alur cerita dengan TF-IDF dan cosine similarity. Membandingkan 4 skenario preprocessing (S1-S4) pada 500 sinopsis TMDB, dievaluasi dengan Hit Rate@5 dan MRR pada 30 kueri uji, plus analisis kegagalan akibat vocabulary mismatch.",
-      "language": "Jupyter Notebook",
-      "stars": 1,
-      "updated_at": "2026-12-21T06:07:46Z"
     }
   ],
   "languages": {
-    "repo_count": 21,
+    "repo_count": 22,
     "weighting": "repo",
     "items": [
       {
@@ -1875,12 +1875,12 @@
         "percent": 18
       },
       {
-        "name": "HTML",
-        "percent": 15
+        "name": "Jupyter Notebook",
+        "percent": 16
       },
       {
-        "name": "Jupyter Notebook",
-        "percent": 12
+        "name": "HTML",
+        "percent": 14
       },
       {
         "name": "C++",
@@ -1888,7 +1888,7 @@
       },
       {
         "name": "Dart",
-        "percent": 11
+        "percent": 10
       },
       {
         "name": "CSS",
@@ -1896,11 +1896,11 @@
       },
       {
         "name": "JavaScript",
-        "percent": 7
+        "percent": 6
       },
       {
         "name": "Packet Tracer",
-        "percent": 5
+        "percent": 4
       },
       {
         "name": "Other",
